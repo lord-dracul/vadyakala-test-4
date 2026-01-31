@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kerala Kshetra Vadyakala Academy | Official Website</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+.lang-switch{
+  text-align:right;
+  margin-top:10px;
+}
+.lang-switch button{
+  background:white;
+  border:1px solid #ddd;
+  color:#2f4fa3;
+  padding:6px 12px;
+  margin-left:5px;
+  border-radius:5px;
+  cursor:pointer;
+  font-weight:600;
+}
+.lang-switch button.active{
+  background:#2f4fa3;
+  color:white;
+}
+
+.lang-ml{display:none;}
+
+:root{
+  --primary:#2f4fa3;
+  --secondary:#eaf0ff;
+  --dark:#1f2f6b;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background:#f6f8ff;
+  color:#222;
+  line-height:1.7;
+}
+
+header{
+  background:linear-gradient(135deg,var(--primary),var(--dark));
+  color:white;
+  text-align:center;
+  padding:30px 15px;
+}
+header img{
+  max-height:120px;
+  margin-bottom:10px;
+}
+header h1{margin:10px 0 5px}
+header h3{margin:0;font-weight:400;font-size:1.1em}
+
+/* NAV */
+nav{
+  background:white;
+  box-shadow:0 2px 10px rgba(0,0,0,.08);
+  text-align:center;
+  padding:12px;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+nav a{
+  color:var(--primary);
+  text-decoration:none;
+  font-weight:600;
+  margin:0 12px;
+  font-size:.95em;
+}
+nav a:hover{color:var(--dark)}
+
+/* SECTIONS */
+section{
+  max-width:1100px;
+  margin:40px auto;
+  padding:30px;
+  background:white;
+  border-radius:10px;
+  box-shadow:0 5px 20px rgba(0,0,0,.05);
+}
+section h2{
+  color:var(--primary);
+  border-left:6px solid var(--primary);
+  padding-left:12px;
+  margin-top:0;
+}
+
+.lang{
+  color:#555;
+  background:var(--secondary);
+  padding:15px;
+  border-radius:6px;
+  margin-top:10px;
+}
+
+/* PLACEHOLDERS */
+.placeholder{
+  border:2px dashed var(--primary);
+  background:#f9fbff;
+  padding:20px;
+  border-radius:6px;
+  color:#555;
+}
+
+/* LIST */
+ul{padding-left:20px}
+li{margin:8px 0}
+
+/* GALLERY */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+}
+.gallery div{
+  background:var(--secondary);
+  height:160px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:600;
+  color:var(--primary);
+  border-radius:8px;
+}
+
+/* FOOTER */
+footer{
+  background:var(--dark);
+  color:white;
+  text-align:center;
+  padding:25px;
+  margin-top:50px;
+}
+footer p{margin:5px;font-size:.9em}
+
+/* MOBILE */
+@media(max-width:600px){
+  nav a{display:inline-block;margin:6px}
+  section{margin:20px 10px;padding:20px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="1001011670.jpg" alt="Kerala Kshetra Vadyakala Academy Logo">
+  <h1>Kerala Kshetra Vadyakala Academy</h1>
+  <h3>കേരള ക്ഷേത്ര വാദ്യകലാ അക്കാദമി (Reg. No. 646/90)</h3>
+</header>
+
+<nav>
+    <div class="lang-switch">
+  <button onclick="setLang('en')" id="btn-en" class="active">English</button>
+  <button onclick="setLang('ml')" id="btn-ml">മലയാളം</button>
+</div>
+
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#history">History</a>
+  <a href="#activities">Activities</a>
+  <a href="#awards">Awards</a>
+  <a href="#office">Office Bearers</a>
+  <a href="#branches">District Branches</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <section id="home">
+  <h2 class="lang-en">Welcome</h2>
+  <h2 class="lang-ml">സ്വാഗതം</h2>
+
+  <p class="lang-en">
+    Official website of the Kerala Kshetra Vadyakala Academy, dedicated to preserving Kerala’s temple percussion traditions.
+  </p>
+
+  <p class="lang-ml">
+    കേരളത്തിലെ ക്ഷേത്ര വാദ്യകലയുടെ സംരക്ഷണത്തിനും പ്രോത്സാഹനത്തിനുമായി പ്രവർത്തിക്കുന്ന കേരള ക്ഷേത്ര വാദ്യകലാ അക്കാദമിയുടെ ഔദ്യോഗിക വെബ്സൈറ്റിലേക്ക് സ്വാഗതം.
+  </p>
+</section>
+
+  <h2>Welcome</h2>
+  <p>
+    Official website of the Kerala Kshetra Vadyakala Academy, a registered cultural organisation committed to protecting, promoting and supporting Kerala’s traditional temple percussion arts and artists.
+  </p>
+</section>
+<section id="about">
+  <h2 class="lang-en">About the Organisation</h2>
+  <h2 class="lang-ml">സംഘടനയെ കുറിച്ച്</h2>
+
+  <p class="lang-en">
+    Kerala Kshetra Vadyakala Academy is a registered cultural organisation (Reg. No. 646/90).
+  </p>
+
+  <p class="lang-ml">
+    കേരള ക്ഷേത്ര വാദ്യകലാ അക്കാദമി (രജിസ്‌ട്രേഷൻ നമ്പർ 646/90) ഒരു രജിസ്റ്റർ ചെയ്ത സാംസ്കാരിക സംഘടനയാണ്.
+  </p>
+</section>
+<script>
+function setLang(lang){
+  document.querySelectorAll('.lang-en').forEach(el=>{
+    el.style.display = (lang === 'en') ? 'block' : 'none';
+  });
+  document.querySelectorAll('.lang-ml').forEach(el=>{
+    el.style.display = (lang === 'ml') ? 'block' : 'none';
+  });
+
+  document.getElementById('btn-en').classList.remove('active');
+  document.getElementById('btn-ml').classList.remove('active');
+  document.getElementById('btn-'+lang).classList.add('active');
+}
+</script>
+
+<section id="about">
+  <h2>About the Organisation</h2>
+  <p>
+    Kerala Kshetra Vadyakala Academy is a registered cultural organisation (Reg. No. 646/90) working for the preservation, promotion and welfare of temple percussion art forms and artists across Kerala.
+  </p>
+  <div class="lang">
+    കേരളത്തിലെ ക്ഷേത്രവാദ്യകലയുടെ സംരക്ഷണവും പ്രോത്സാഹനവും കലാകാരന്മാരുടെ ക്ഷേമവും ലക്ഷ്യമാക്കി പ്രവർത്തിക്കുന്ന രജിസ്റ്റർ ചെയ്ത സാംസ്കാരിക സംഘടനയാണ് കേരള ക്ഷേത്ര വാദ്യകലാ അക്കാദമി.
+  </div>
+</section>
+
+<section id="history">
+  <h2>History (ചരിത്രം)</h2>
+  <div class="placeholder">
+    ഇവിടെ അക്കാദമിയുടെ സമ്പൂർണ്ണ ചരിത്രം മലയാളത്തിൽ ഫോർമാറ്റ് ചെയ്ത രീതിയിൽ ചേർക്കുന്നതാണ്.
+  </div>
+</section>
+
+<section id="activities">
+  <h2>Activities & Social Service</h2>
+  <ul>
+    <li>Flood relief and rehabilitation activities</li>
+    <li>COVID-19 medical and financial support</li>
+    <li>Food kit distribution and community kitchens</li>
+    <li>Artist welfare schemes, treatment assistance</li>
+    <li>Training camps and awareness programs</li>
+  </ul>
+</section>
+
+<section id="awards">
+  <h2>Awards & Honours</h2>
+  <div class="placeholder">
+    അക്കാദമി നൽകുന്ന പുരസ്കാരങ്ങളും അംഗീകാരങ്ങളും വർഷംവാരിയായി ഇവിടെ ഉൾപ്പെടുത്തുന്നതാണ്.
+  </div>
+</section>
+
+<section id="office">
+  <h2>Office Bearers</h2>
+  <div class="placeholder">
+    President, General Secretary, Treasurer, Vice Presidents, Joint Secretaries, Executive Committee Members – വിശദാംശങ്ങൾ ഇവിടെ.
+  </div>
+</section>
+
+<section id="branches">
+  <h2>District Branches (14 Districts)</h2>
+  <div class="placeholder">
+    കേരളത്തിലെ 14 ജില്ലകളിലെ ബ്രാഞ്ചുകളുടെ വിശദാംശങ്ങളും ഭാരവാഹികളും ഇവിടെ ഉൾപ്പെടുത്തുന്നതാണ്.
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Image Gallery</h2>
+  <div class="gallery">
+    <div>Festival Performances</div>
+    <div>Chenda Melam</div>
+    <div>Panchavadyam</div>
+    <div>Training Camps</div>
+    <div>Flood Relief</div>
+    <div>COVID Service</div>
+    <div>Meetings</div>
+    <div>Anniversary Events</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p><strong>Email:</strong> info@kkva.org</p>
+  <p><strong>Phone:</strong> +91 XXXXXXXXXX</p>
+</section>
+
+<footer>
+  <p>© Kerala Kshetra Vadyakala Academy</p>
+  <p>Official Cultural Organisation | Government Registered</p>
+</footer>
+
+</body>
+</html>
